@@ -1,5 +1,17 @@
 # golang-web-scraper
 
+<p align="center">
+  <img src="https://img.shields.io/github/stars/harshuCodes-git/golang-web-scraper?style=for-the-badge&logo=github" alt="Stars">
+  <img src="https://img.shields.io/github/forks/harshuCodes-git/golang-web-scraper?style=for-the-badge&logo=github" alt="Forks">
+  <img src="https://img.shields.io/github/watchers/harshuCodes-git/golang-web-scraper?style=for-the-badge&logo=github" alt="Watchers">
+  <img src="https://img.shields.io/github/contributors/harshuCodes-git/golang-web-scraper?style=for-the-badge&logo=github" alt="Contributors">
+  <br>
+  <img src="https://img.shields.io/github/last-commit/harshuCodes-git/golang-web-scraper?style=for-the-badge&logo=github" alt="Last Commit">
+  <img src="https://img.shields.io/github/issues/harshuCodes-git/golang-web-scraper?style=for-the-badge&logo=github" alt="Issues">
+  <img src="https://img.shields.io/github/license/harshuCodes-git/golang-web-scraper?style=for-the-badge&logo=github" alt="License">
+  <img src="https://img.shields.io/github/repo-size/harshuCodes-git/golang-web-scraper?style=for-the-badge&logo=github" alt="Repo Size">
+</p>
+
 A multi-platform web scraper built in Go. Supports scraping Instagram, GitHub, LinkedIn, and general websites with CSV export.
 
 ## Features
